@@ -15,7 +15,7 @@ I design and build **end-to-end AI systems** — from data pipelines and model d
 - 🔭 **Current Work:** Local-first AI systems & interpretable ML (XAI)
 - 🌱 **Exploring:** Transformers, Generative AI, Reinforcement Learning
 - 🧩 **Interests:** Brain-Computer Interfaces (BCI), Robotics, Edge AI
-- 🎓 **Background:** Data Science & AI @ Zewail City
+- 🎓 **Background:**  MSc. Autonomous Systems @ ELTE, Data Science & AI @ Zewail City
 - ⚡ **Edge:** I bridge **software ↔ hardware**, turning models into real-world systems
 
 ---
